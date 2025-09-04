@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FocusPause</string>
+    <string name="accessibility_service_description">FocusPause monitors app usage to help you take mindful breaks from distracting apps. This service detects when you open blocked apps and shows a pause screen with a countdown timer.</string>
+</resources>
